@@ -1,0 +1,125 @@
+/* General Reset */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Full height for centering */
+    font-family: 'Arial', sans-serif; /* Consistent font */
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* Background Styles */
+body {
+    background-color: #d8f3dc; /* Light green background */
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: flex-start; /* Align the form towards the top */
+    padding: 20px 10px; /* Padding for better spacing */
+}
+
+/* Form Container */
+.form-container {
+    width: 100%; /* Full width */
+    max-width: 500px; /* Compact width for the form */
+    padding: 0; /* No padding for a compact design */
+    background: none; /* No visible box */
+    text-align: left; /* Align text to the left */
+}
+
+/* Form Heading */
+.form-container h1 {
+    text-align: center; /* Center align the heading */
+    font-size: 24px; /* Adjusted font size */
+    margin-bottom: 20px; /* Space below the heading */
+    color: #1b4332; /* Dark green */
+}
+
+/* Section Titles */
+.form-container h3 {
+    font-size: 18px; /* Section heading size */
+    color: #1b4332; /* Dark green */
+    margin-bottom: 10px; /* Space below the section title */
+}
+
+/* Label Styles */
+label {
+    display: block; /* Block layout for proper spacing */
+    margin-bottom: 5px; /* Space below the label */
+    font-weight: bold; /* Bold labels */
+    color: #1b4332; /* Dark green */
+}
+
+/* Input and Select Styles */
+input, select, textarea {
+    width: 100%; /* Full width */
+    padding: 8px; /* Inner padding for comfortable typing */
+    font-size: 14px; /* Readable font size */
+    border: 1px solid #ccc; /* Light gray border */
+    border-radius: 4px; /* Slightly rounded corners */
+    margin-bottom: 15px; /* Space below each field */
+    background-color: #ffffff; /* White background for inputs */
+}
+
+/* Textarea Specific Styles */
+textarea {
+    resize: vertical; /* Allow vertical resizing */
+    min-height: 80px; /* Set a minimum height */
+}
+
+/* Button Styles */
+button {
+    width: 100%; /* Full width for uniformity */
+    padding: 10px; /* Padding inside the button */
+    font-size: 16px; /* Font size */
+    font-weight: bold; /* Bold text */
+    color: #ffffff; /* White text */
+    background-color: #4caf50; /* Green button */
+    border: none; /* Remove border */
+    border-radius: 4px; /* Slightly rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s ease; /* Smooth hover effect */
+}
+
+/* Register Button */
+button.register-btn {
+    margin-bottom: 15px; /* Add space below Register button */
+}
+
+button:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+/* Update Button Styles */
+button.update-btn {
+    background-color: #007bff; /* Blue background for the update button */
+    color: #ffffff; /* White text */
+    transition: background-color 0.3s ease; /* Smooth hover effect */
+}
+
+button.update-btn:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Success/Error Message Styles */
+.message {
+    text-align: center; /* Center align the message */
+    font-size: 16px; /* Slightly larger font size */
+    color: #1b4332; /* Dark green for success messages */
+    margin-bottom: 15px; /* Space below the message */
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .form-container {
+        padding: 0; /* Remove extra padding for smaller screens */
+    }
+
+    input, select, textarea {
+        font-size: 13px; /* Adjust font size for smaller devices */
+        padding: 6px; /* Reduce padding for compact fields */
+    }
+
+    button {
+        font-size: 14px; /* Adjust button font size */
+        padding: 8px; /* Reduce button padding */
+    }
+}

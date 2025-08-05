@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Data Page</title>
+    <link rel="stylesheet" href="patientdata.css">
+</head>
+<body>
+    <header>
+        <h1>Patient Data Management</h1>
+        <button id="addPatientBtn">Add Patient</button>
+    </header>
+    
+    <main>
+        <div id="patientCards" class="patient-cards">
+            <!-- Patient cards will be dynamically inserted here -->
+        </div>
+    </main>
+
+    <div id="patientModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle">Add Patient</h2>
+            <form id="patientForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+                
+                <label for="age">Age:</label>
+                <input type="number" id="age" required>
+                
+                <label for="gender">Gender:</label>
+                <select id="gender">
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="medications">Current Medications:</label>
+                <textarea id="medications"></textarea>
+
+                <button type="submit">Save Patient</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="patientdata.js"></script>
+</body>
+</html>

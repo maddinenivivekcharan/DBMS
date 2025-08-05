@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmacogenomics Login</title>
+    <link rel="stylesheet" href="login.css">
+</head> 
+<body>
+    <div class="login-container">
+        <header>
+            <h1>Welcome to PharmaPredict: Personalized Medicine</h1>
+            <img src="d2.jpg" alt="Logo" class="logo" style="height: 40px; width: 40px;">
+        </header>
+        <form action="login.php" method="POST">
+            <div class="input-group">
+                <label for="username">Username or Email</label>
+                <input type="text" name="username" id="username" placeholder="Enter your username or email" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password" placeholder="Enter your password" required>
+                <button type="button" id="toggle-password">👁️</button>
+            </div>
+            <div class="input-group">
+                <label for="role">Select Role</label>
+                <select name="role" id="role" required>
+                    <option value="">--Select Role--</option>
+                    <option value="doctor">doctor</option>
+                    <option value="patient">Patient</option>
+                    <option value="researcher">researcher</option>
+                </select>
+            </div>
+            <div class="remember-me">
+                <input type="checkbox" id="remember-me" name="remember-me">
+                <label for="remember-me">Remember Me</label>
+            </div>
+            <button type="submit" class="login-button">Login</button>
+            <a href="#" class="forgot-password">Forgot Password?</a>
+        </form>
+        <footer>
+            <p>New here? <a href="#">Create an account</a></p>
+            <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </footer>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

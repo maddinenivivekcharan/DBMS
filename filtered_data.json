@@ -1,0 +1,3242 @@
+[
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 4,
+        "SNP_ID": 10,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 4,
+        "SNP_ID": 10,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 4,
+        "SNP_ID": 10,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 4,
+        "SNP_ID": 11,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 4,
+        "SNP_ID": 11,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 4,
+        "SNP_ID": 11,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 4,
+        "SNP_ID": 12,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 4,
+        "SNP_ID": 12,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 4,
+        "SNP_ID": 12,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 39,
+        "SNP_ID": 115,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 39,
+        "SNP_ID": 115,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 39,
+        "SNP_ID": 115,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 39,
+        "SNP_ID": 116,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 39,
+        "SNP_ID": 116,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 39,
+        "SNP_ID": 116,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 39,
+        "SNP_ID": 117,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 39,
+        "SNP_ID": 117,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 39,
+        "SNP_ID": 117,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 65,
+        "SNP_ID": 193,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 65,
+        "SNP_ID": 193,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 65,
+        "SNP_ID": 193,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 65,
+        "SNP_ID": 194,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 65,
+        "SNP_ID": 194,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 65,
+        "SNP_ID": 194,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 65,
+        "SNP_ID": 195,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 65,
+        "SNP_ID": 195,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 65,
+        "SNP_ID": 195,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 66,
+        "SNP_ID": 196,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 66,
+        "SNP_ID": 196,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 66,
+        "SNP_ID": 196,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 66,
+        "SNP_ID": 197,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 66,
+        "SNP_ID": 197,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 66,
+        "SNP_ID": 197,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 66,
+        "SNP_ID": 198,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 66,
+        "SNP_ID": 198,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 66,
+        "SNP_ID": 198,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 93,
+        "SNP_ID": 277,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 93,
+        "SNP_ID": 277,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 93,
+        "SNP_ID": 277,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 93,
+        "SNP_ID": 278,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 93,
+        "SNP_ID": 278,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 93,
+        "SNP_ID": 278,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 93,
+        "SNP_ID": 279,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 93,
+        "SNP_ID": 279,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 93,
+        "SNP_ID": 279,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 127,
+        "SNP_ID": 379,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 127,
+        "SNP_ID": 379,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 127,
+        "SNP_ID": 379,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 127,
+        "SNP_ID": 380,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 127,
+        "SNP_ID": 380,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 127,
+        "SNP_ID": 380,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 127,
+        "SNP_ID": 381,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 127,
+        "SNP_ID": 381,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 127,
+        "SNP_ID": 381,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 131,
+        "SNP_ID": 391,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 131,
+        "SNP_ID": 391,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 131,
+        "SNP_ID": 391,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 131,
+        "SNP_ID": 392,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 131,
+        "SNP_ID": 392,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 131,
+        "SNP_ID": 392,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 131,
+        "SNP_ID": 393,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 131,
+        "SNP_ID": 393,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 131,
+        "SNP_ID": 393,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 146,
+        "SNP_ID": 436,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 146,
+        "SNP_ID": 436,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 146,
+        "SNP_ID": 436,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 146,
+        "SNP_ID": 437,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 146,
+        "SNP_ID": 437,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 146,
+        "SNP_ID": 437,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 146,
+        "SNP_ID": 438,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 146,
+        "SNP_ID": 438,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 146,
+        "SNP_ID": 438,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 182,
+        "SNP_ID": 544,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 182,
+        "SNP_ID": 544,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 182,
+        "SNP_ID": 544,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 182,
+        "SNP_ID": 545,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 182,
+        "SNP_ID": 545,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 182,
+        "SNP_ID": 545,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 182,
+        "SNP_ID": 546,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 182,
+        "SNP_ID": 546,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 182,
+        "SNP_ID": 546,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 329,
+        "SNP_ID": 985,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 329,
+        "SNP_ID": 985,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 329,
+        "SNP_ID": 985,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 329,
+        "SNP_ID": 986,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 329,
+        "SNP_ID": 986,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 329,
+        "SNP_ID": 986,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 329,
+        "SNP_ID": 987,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 329,
+        "SNP_ID": 987,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 329,
+        "SNP_ID": 987,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 397,
+        "SNP_ID": 1189,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 397,
+        "SNP_ID": 1189,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 397,
+        "SNP_ID": 1189,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 397,
+        "SNP_ID": 1190,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 397,
+        "SNP_ID": 1190,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 397,
+        "SNP_ID": 1190,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 397,
+        "SNP_ID": 1191,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 397,
+        "SNP_ID": 1191,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 397,
+        "SNP_ID": 1191,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 425,
+        "SNP_ID": 1273,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 425,
+        "SNP_ID": 1273,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 425,
+        "SNP_ID": 1273,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 425,
+        "SNP_ID": 1274,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 425,
+        "SNP_ID": 1274,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 425,
+        "SNP_ID": 1274,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 425,
+        "SNP_ID": 1275,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 425,
+        "SNP_ID": 1275,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 425,
+        "SNP_ID": 1275,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 446,
+        "SNP_ID": 1336,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 446,
+        "SNP_ID": 1336,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 446,
+        "SNP_ID": 1336,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 446,
+        "SNP_ID": 1337,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 446,
+        "SNP_ID": 1337,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 446,
+        "SNP_ID": 1337,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 446,
+        "SNP_ID": 1338,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 446,
+        "SNP_ID": 1338,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 446,
+        "SNP_ID": 1338,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 548,
+        "SNP_ID": 1642,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 548,
+        "SNP_ID": 1642,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 548,
+        "SNP_ID": 1642,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 548,
+        "SNP_ID": 1643,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 548,
+        "SNP_ID": 1643,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 548,
+        "SNP_ID": 1643,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 548,
+        "SNP_ID": 1644,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 548,
+        "SNP_ID": 1644,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 548,
+        "SNP_ID": 1644,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 592,
+        "SNP_ID": 1774,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 592,
+        "SNP_ID": 1774,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 592,
+        "SNP_ID": 1774,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 592,
+        "SNP_ID": 1775,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 592,
+        "SNP_ID": 1775,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 592,
+        "SNP_ID": 1775,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 592,
+        "SNP_ID": 1776,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 592,
+        "SNP_ID": 1776,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 592,
+        "SNP_ID": 1776,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 632,
+        "SNP_ID": 1894,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 632,
+        "SNP_ID": 1894,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 632,
+        "SNP_ID": 1894,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 632,
+        "SNP_ID": 1895,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 632,
+        "SNP_ID": 1895,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 632,
+        "SNP_ID": 1895,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 632,
+        "SNP_ID": 1896,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 632,
+        "SNP_ID": 1896,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 632,
+        "SNP_ID": 1896,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 646,
+        "SNP_ID": 1936,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 646,
+        "SNP_ID": 1936,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 646,
+        "SNP_ID": 1936,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 646,
+        "SNP_ID": 1937,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 646,
+        "SNP_ID": 1937,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 646,
+        "SNP_ID": 1937,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 646,
+        "SNP_ID": 1938,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 646,
+        "SNP_ID": 1938,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 646,
+        "SNP_ID": 1938,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 710,
+        "SNP_ID": 2128,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 710,
+        "SNP_ID": 2128,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 710,
+        "SNP_ID": 2128,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 710,
+        "SNP_ID": 2129,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 710,
+        "SNP_ID": 2129,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 710,
+        "SNP_ID": 2129,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 710,
+        "SNP_ID": 2130,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 710,
+        "SNP_ID": 2130,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 710,
+        "SNP_ID": 2130,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 759,
+        "SNP_ID": 2275,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 759,
+        "SNP_ID": 2275,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 759,
+        "SNP_ID": 2275,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 759,
+        "SNP_ID": 2276,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 759,
+        "SNP_ID": 2276,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 759,
+        "SNP_ID": 2276,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 759,
+        "SNP_ID": 2277,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 759,
+        "SNP_ID": 2277,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 759,
+        "SNP_ID": 2277,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 876,
+        "SNP_ID": 2626,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 876,
+        "SNP_ID": 2626,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 876,
+        "SNP_ID": 2626,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 876,
+        "SNP_ID": 2627,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 876,
+        "SNP_ID": 2627,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 876,
+        "SNP_ID": 2627,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 876,
+        "SNP_ID": 2628,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 876,
+        "SNP_ID": 2628,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 876,
+        "SNP_ID": 2628,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 960,
+        "SNP_ID": 2878,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 960,
+        "SNP_ID": 2878,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 960,
+        "SNP_ID": 2878,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 960,
+        "SNP_ID": 2879,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 960,
+        "SNP_ID": 2879,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 960,
+        "SNP_ID": 2879,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 960,
+        "SNP_ID": 2880,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 960,
+        "SNP_ID": 2880,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 960,
+        "SNP_ID": 2880,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 976,
+        "SNP_ID": 2926,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 976,
+        "SNP_ID": 2926,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 976,
+        "SNP_ID": 2926,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 976,
+        "SNP_ID": 2927,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 976,
+        "SNP_ID": 2927,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 976,
+        "SNP_ID": 2927,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 976,
+        "SNP_ID": 2928,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 976,
+        "SNP_ID": 2928,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 976,
+        "SNP_ID": 2928,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1048,
+        "SNP_ID": 3142,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1048,
+        "SNP_ID": 3142,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1048,
+        "SNP_ID": 3142,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1048,
+        "SNP_ID": 3143,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1048,
+        "SNP_ID": 3143,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1048,
+        "SNP_ID": 3143,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1048,
+        "SNP_ID": 3144,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1048,
+        "SNP_ID": 3144,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1048,
+        "SNP_ID": 3144,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1070,
+        "SNP_ID": 3208,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1070,
+        "SNP_ID": 3208,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1070,
+        "SNP_ID": 3208,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1070,
+        "SNP_ID": 3209,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1070,
+        "SNP_ID": 3209,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1070,
+        "SNP_ID": 3209,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1070,
+        "SNP_ID": 3210,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1070,
+        "SNP_ID": 3210,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1070,
+        "SNP_ID": 3210,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1178,
+        "SNP_ID": 3532,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1178,
+        "SNP_ID": 3532,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1178,
+        "SNP_ID": 3532,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1178,
+        "SNP_ID": 3533,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1178,
+        "SNP_ID": 3533,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1178,
+        "SNP_ID": 3533,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1178,
+        "SNP_ID": 3534,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1178,
+        "SNP_ID": 3534,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1178,
+        "SNP_ID": 3534,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1350,
+        "SNP_ID": 4048,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1350,
+        "SNP_ID": 4048,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1350,
+        "SNP_ID": 4048,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1350,
+        "SNP_ID": 4049,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1350,
+        "SNP_ID": 4049,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1350,
+        "SNP_ID": 4049,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1350,
+        "SNP_ID": 4050,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1350,
+        "SNP_ID": 4050,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1350,
+        "SNP_ID": 4050,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1400,
+        "SNP_ID": 4198,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1400,
+        "SNP_ID": 4198,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1400,
+        "SNP_ID": 4198,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1400,
+        "SNP_ID": 4199,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1400,
+        "SNP_ID": 4199,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1400,
+        "SNP_ID": 4199,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1400,
+        "SNP_ID": 4200,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1400,
+        "SNP_ID": 4200,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1400,
+        "SNP_ID": 4200,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1419,
+        "SNP_ID": 4255,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1419,
+        "SNP_ID": 4255,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1419,
+        "SNP_ID": 4255,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1419,
+        "SNP_ID": 4256,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1419,
+        "SNP_ID": 4256,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1419,
+        "SNP_ID": 4256,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1419,
+        "SNP_ID": 4257,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1419,
+        "SNP_ID": 4257,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1419,
+        "SNP_ID": 4257,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1475,
+        "SNP_ID": 4423,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1475,
+        "SNP_ID": 4423,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1475,
+        "SNP_ID": 4423,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1475,
+        "SNP_ID": 4424,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1475,
+        "SNP_ID": 4424,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1475,
+        "SNP_ID": 4424,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1475,
+        "SNP_ID": 4425,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1475,
+        "SNP_ID": 4425,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1475,
+        "SNP_ID": 4425,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1517,
+        "SNP_ID": 4549,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1517,
+        "SNP_ID": 4549,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1517,
+        "SNP_ID": 4549,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1517,
+        "SNP_ID": 4550,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1517,
+        "SNP_ID": 4550,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1517,
+        "SNP_ID": 4550,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1517,
+        "SNP_ID": 4551,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1517,
+        "SNP_ID": 4551,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1517,
+        "SNP_ID": 4551,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1578,
+        "SNP_ID": 4732,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1578,
+        "SNP_ID": 4732,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1578,
+        "SNP_ID": 4732,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1578,
+        "SNP_ID": 4733,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1578,
+        "SNP_ID": 4733,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1578,
+        "SNP_ID": 4733,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1578,
+        "SNP_ID": 4734,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1578,
+        "SNP_ID": 4734,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1578,
+        "SNP_ID": 4734,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1605,
+        "SNP_ID": 4813,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1605,
+        "SNP_ID": 4813,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1605,
+        "SNP_ID": 4813,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1605,
+        "SNP_ID": 4814,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1605,
+        "SNP_ID": 4814,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1605,
+        "SNP_ID": 4814,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1605,
+        "SNP_ID": 4815,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1605,
+        "SNP_ID": 4815,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1605,
+        "SNP_ID": 4815,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1653,
+        "SNP_ID": 4957,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1653,
+        "SNP_ID": 4957,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1653,
+        "SNP_ID": 4957,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1653,
+        "SNP_ID": 4958,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1653,
+        "SNP_ID": 4958,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1653,
+        "SNP_ID": 4958,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1653,
+        "SNP_ID": 4959,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1653,
+        "SNP_ID": 4959,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1653,
+        "SNP_ID": 4959,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1675,
+        "SNP_ID": 5023,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1675,
+        "SNP_ID": 5023,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1675,
+        "SNP_ID": 5023,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1675,
+        "SNP_ID": 5024,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1675,
+        "SNP_ID": 5024,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1675,
+        "SNP_ID": 5024,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1675,
+        "SNP_ID": 5025,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1675,
+        "SNP_ID": 5025,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Adverse"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1675,
+        "SNP_ID": 5025,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1829,
+        "SNP_ID": 5485,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1829,
+        "SNP_ID": 5485,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1829,
+        "SNP_ID": 5485,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "A",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1829,
+        "SNP_ID": 5486,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1829,
+        "SNP_ID": 5486,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1829,
+        "SNP_ID": 5486,
+        "Reference_Allele": "T",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1829,
+        "SNP_ID": 5487,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 1,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1829,
+        "SNP_ID": 5487,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1829,
+        "SNP_ID": 5487,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "C",
+        "Drug_ID": 121,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1939,
+        "SNP_ID": 5815,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1939,
+        "SNP_ID": 5815,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1939,
+        "SNP_ID": 5815,
+        "Reference_Allele": "C",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1939,
+        "SNP_ID": 5816,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1939,
+        "SNP_ID": 5816,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1939,
+        "SNP_ID": 5816,
+        "Reference_Allele": "A",
+        "Alternate_Allele": "G",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1939,
+        "SNP_ID": 5817,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 1,
+        "drug_response": "Moderate"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1939,
+        "SNP_ID": 5817,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 61,
+        "drug_response": "Effective"
+    },
+    {
+        "disease_id": 1,
+        "disease_name": "Diabetes",
+        "Patient_ID": 1939,
+        "SNP_ID": 5817,
+        "Reference_Allele": "G",
+        "Alternate_Allele": "T",
+        "Drug_ID": 121,
+        "drug_response": "Ineffective"
+    }
+]

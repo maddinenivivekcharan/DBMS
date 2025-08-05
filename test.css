@@ -1,0 +1,139 @@
+/* General Reset */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%; /* Full height for centering */
+    font-family: Arial, sans-serif; /* Consistent font */
+    background-color: #d8f3dc; /* Light green background */
+    scroll-behavior: smooth; /* Smooth scrolling for anchor links */
+}
+
+/* Center Everything */
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Center vertically */
+    align-items: center; /* Center horizontally */
+    min-height: 100vh; /* Full viewport height */
+    padding: 20px;
+    box-sizing: border-box; /* Include padding in dimensions */
+    text-align: center; /* Center-align all text */
+}
+
+/* Page Title */
+h1 {
+    font-size: 28px;
+    color: #1b4332;
+    margin-bottom: 20px;
+}
+
+/* Section Titles */
+h2 {
+    font-size: 22px;
+    color: #1b4332;
+    margin-bottom: 15px;
+}
+
+/* Forms */
+form {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    text-align: left; /* Align content inside the form to the left */
+    width: 100%;
+    max-width: 500px; /* Maximum width for forms */
+}
+
+/* Form Labels */
+label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #1b4332;
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="number"],
+input[type="datetime-local"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    background-color: #f9f9f9;
+}
+
+/* Buttons */
+button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #4caf50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Table Styling */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 500px;
+    background: #fff;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+}
+
+th, td {
+    text-align: left;
+    padding: 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+}
+
+th {
+    background-color: #1b4332;
+    color: white;
+    font-weight: bold;
+}
+
+td {
+    background-color: #f9f9f9;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    form {
+        padding: 15px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="datetime-local"] {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    th, td {
+        font-size: 12px;
+        padding: 6px;
+    }
+}

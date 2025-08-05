@@ -1,0 +1,97 @@
+/* General Reset */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #d8f3dc;
+}
+
+/* Center Container */
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Title Styling */
+h1 {
+    font-size: 28px;
+    color: #1b4332;
+    margin-bottom: 30px;
+}
+
+/* Form Styling */
+form {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+/* Form Fields */
+label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #1b4332;
+    display: block;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    background-color: #f9f9f9;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #4caf50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+button[onclick] {
+    background-color: #007bff;
+}
+
+button[onclick]:hover {
+    background-color: #0056b3;
+}
+
+/* Message Styling */
+p {
+    font-size: 14px;
+    color: #1b4332;
+    text-align: center;
+    margin-top: 15px;
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Drug Response Prediction</title>
+</head>
+<body>
+    <h2>Predict Drug Recommendation</h2>
+    <form action="predict.php" method="POST">
+        <label for="disease_id">Disease ID:</label><br>
+        <input type="number" id="disease_id" name="disease_id" required><br><br>
+
+        <label for="allele">Allele:</label><br>
+        <input type="text" id="allele" name="allele" required><br><br>
+
+        <label for="effect">SNP Effect:</label><br>
+        <input type="text" id="effect" name="effect" required><br><br>
+
+        <button type="submit">Predict</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaPredict: Personalized Medicine</title>
+    <link rel="stylesheet" href="pharmhomecss.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="branding">
+                <h1>PharmaPredict</h1>
+                <p>Revolutionizing Healthcare Through Personalized Medicine</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="http://localhost/pharm/home.php" class="btn primary-btn">Login</a></li>
+                    <li><a href="http://localhost/pharm/admin_reg.php" onclick="askPassword('admin_reg.php')" class="btn secondary-btn">Register</a></li>
+                    <li><a href="#" onclick="askPassword('http://127.0.0.1:5000/predict')" class="btn primary-btn">Predict</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Your Health, Our Priority</h2>
+            <p>Explore the future of healthcare powered by genomics and AI-driven predictions.</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Why PharmaPredict?</h2>
+            <div class="feature-list">
+                <div class="feature-item">
+                    <i class="fas fa-dna"></i>
+                    <h3>Genomic Insights</h3>
+                    <p>Understand how your unique DNA influences your health and drug response.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Secure Data</h3>
+                    <p>Enjoy peace of mind with advanced encryption and secure data storage.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-user-md"></i>
+                    <h3>Expert Support</h3>
+                    <p>Get guidance from healthcare professionals tailored to your genetic profile.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <i class="fas fa-user-plus"></i>
+                    <h3>Create Your Profile</h3>
+                    <p>Sign up and provide basic details to get started.</p>
+                </div>
+                <div class="step">
+                    <i class="fas fa-vials"></i>
+                    <h3>Genetic Testing</h3>
+                    <p>Upload your genetic data or connect with our testing partners.</p>
+                </div>
+                <div class="step">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Receive Insights</h3>
+                    <p>Get personalized recommendations for better health outcomes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call-to-Action Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Take Charge of Your Health Today</h2>
+            <p>Join PharmaPredict and discover the benefits of personalized medicine.</p>
+            <a href="login.php" class="btn primary-btn">Get Started</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <ul>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+            </ul>
+            <p>&copy; 2024 PharmaPredict. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="pharmhomejs.js"></script>
+</body>
+</html>
